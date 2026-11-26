@@ -2,7 +2,7 @@
 
 Natural State Engineering website and GIS field-coordination platform, prepared by Jonny Page for Tyler. The separate Siteworks and digital-service proposals are discussion documents; they do not record an executed agreement.
 
-Latest update: [GIS overview, responsive layout and Tyler spelling cleanup](docs/gis-overview-release.md).
+Latest update: [November 26 meeting introduction and business workspace](docs/meeting-introduction-2026-11-26.md).
 
 Current entry point: [Complete Natural State project review](https://white-sandpiper-603604.hostingersite.com/). See the [unified review release](docs/unified-review-release.md) for navigation, the preserved backup and production boundaries.
 

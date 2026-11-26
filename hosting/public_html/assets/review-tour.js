@@ -8,7 +8,14 @@
   ['operations-intro.html','Before you open the internal tools','Meet the installer, operator and engineering roles. See what each screen records before you enter the internal app.','operations-preview.png'],
   ['field.html','GIS map & dispatch app','Leave the customer experience and enter the crew workspace. Explore the job queue, dispatch/on-site maps, handoffs and engineering record tabs.','operations-preview.png'],
   ['workspace.html','Job records & property data','Open the office workspace behind the map: customer requests, property details, history, documents and published GIS lookups.','records-preview.jpg'],
+  ["employees.html","Employees, hours & work history","Inspect the planned roster, add a fictional time entry to a project and review individual work history.","employees-preview.jpg"],
+  ["customers.html","Customer management","Search customer and property examples, inspect related assignments and see the contact record behind the job.","customers-preview.jpg"],
+  ["projects.html","Projects & crew assignments","Review the office project board, crew assignments, logged hours and next actions, with links into the full field app.","projects-preview.jpg"],
+  ["inventory.html","Equipment & materials inventory","Inspect asset examples, material quantities and reorder levels. Try recording a material movement.","inventory-preview.jpg"],
+  ["suppliers.html","Suppliers & purchasing","Find researched regional supply contacts and manufacturers, then explore the draft purchasing workflow.","suppliers-preview.jpg"],
+  ["accounting.html","Invoices, expenses & QuickBooks","Prepare a demonstration invoice, inspect job costs and read how authorized QuickBooks sending and year-end records will connect.","accounting-preview.jpg"],
   ['gis-plan.html','Mapping, tracking & customer updates','Understand the public map layers, vehicle choices and notification rules behind the field app. The interactive map illustrates the plan.','operations-preview.png'],
+  ['readiness.html','Current build & launch status','Review what works in the demonstrations and what still needs a production connection, one feature at a time.','readiness-preview.jpg'],
   ['system.html','How the complete system runs','See what I would manage, where records live, how the services connect and which production connections come next.','records-preview.jpg'],
   ['siteworks.html','Siteworks customer concept','Explore the proposed separate service path for grading, clearing and site preparation, including a fictional inquiry preview.','siteworks-preview.jpg'],
   ['proposal.html?chapter=1','Proposal · the overall arrangement','Begin the business discussion: your Engineering business, my contribution and the proposed separate Siteworks company.','proposal-preview.png'],
@@ -19,6 +26,7 @@
   ['proposal.html?chapter=6','Proposal · digital operating role','Review how I would build and manage the website, receptionist, field tools, customer updates and business records around your workflow.','records-preview.jpg'],
   ['proposal.html?chapter=7','Proposal · customer process & decisions','Review the separate-company disclosure and example additional-work authorization, then the decisions needed before starting.','work-order-preview.jpg'],
   ['platform.html','Digital scope & service offers','Compare the company-building and standalone arrangements, included service work and separate provider or advertising expenses.','platform-preview.jpg'],
+  ['planning.html','Natural State launch board','Review the build, the decisions, the production connections and the expansion sequence before our next decisions.','planning-preview.jpg'],
   ['review-complete.html','Review complete · next decisions','Bring the operating plan and proposal together. Note the questions and decisions we should work through before launch.','proposal-preview.png']
  ];
  const path=location.pathname.split('/').pop()||'index.html';
@@ -27,7 +35,7 @@
   const anchors={'engineering-pay':2,'siteworks-ownership':3,siteworks:3,'siteworks-pay':4,growth:5,'digital-system':6,'separate-company-disclosure':7,'work-order-demo':7};
   return anchors[location.hash.slice(1)]||Math.max(1,Math.min(7,parseInt(new URLSearchParams(location.search).get('chapter'),10)||1));
  };
- const current=()=>path==='proposal.html'?8+chapter():steps.findIndex(s=>s[0].split('?')[0]===path);
+ const current=()=>path==='proposal.html'?steps.findIndex(s=>s[0]==='proposal.html?chapter=1')+chapter()-1:steps.findIndex(s=>s[0].split('?')[0]===path);
  const getProject=()=>{try{return new URLSearchParams(location.search).get('project')||localStorage.getItem('ns-review-last-project')||'';}catch(e){return '';}};
  function href(index){
   const target=steps[index][0],id=getProject();

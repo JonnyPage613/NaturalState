@@ -11,3 +11,5 @@ body.ns-review-mode{padding-top:var(--ns-bar-height)}body.ns-review-mode>aside,b
 body.ns-review-mode{--cream:#f3e9d6;--paper:#faf5e9;--olive:#3b4629;--ink:#1b1814;--copper:#b77642;--line:#3b462930;--muted:#5f654f;background:var(--cream);font-family:NSMont,sans-serif}.ns-review-mode h1,.ns-review-mode h2{font-family:NSCinzel,serif;font-weight:600}.ns-review-mode .brand-name{font-family:NSCinzel,serif}
 
 .proposal-document [data-proposal-chapter]>h2{font-size:clamp(24px,2.7vw,34px);line-height:1.25}
+
+.ns-review-dropdown{max-height:calc(100vh - 140px);overflow-y:auto}.meeting-skip{position:fixed;left:15px;top:-90px;z-index:9999;background:#3b4629;color:#f3e9d6;padding:12px}.meeting-skip:focus{top:9px}
